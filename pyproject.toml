@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stillopen"
+dynamic = ["version"]
+description = "Your AWS key leaked and you deleted it. What is still open?"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Shivam Kumar", email = "informshivam002@gmail.com" }]
+keywords = ["aws", "security", "incident-response", "cloudtrail", "iam", "dfir"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+stillopen = "stillopen.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Shivam-kumar-jha/stillopen"
+
+[dependency-groups]
+dev = ["boto3", "moto[iam,sts]", "mypy", "pytest", "pytest-xdist", "ruff"]
+
+[tool.hatch.version]
+path = "src/stillopen/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 125
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = [
+    "SIM102", "SIM114", # separate questions are easier to read than one long one
+    "SIM905", # the word lists are easier to read and extend as text
+]
+
+[tool.mypy]
+strict = true
+files = ["src"]
