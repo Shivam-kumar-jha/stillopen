@@ -1,0 +1,591 @@
+{
+ "Records": [
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T02:00:07Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateUser",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "userName": "ci-deploy"
+   },
+   "responseElements": {
+    "user": {
+     "path": "/",
+     "userName": "ci-deploy",
+     "userId": "krfz5692ypl1do1h7e1s",
+     "arn": "arn:aws:iam::123456789012:user/ci-deploy",
+     "createDate": "Dec 25, 2026, 10:57:30 AM"
+    }
+   },
+   "readOnly": false,
+   "eventID": "7a5fcd69-db37-4226-a4bf-56eba5d23097",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T02:00:14Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateUser",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "userName": "backup-bot"
+   },
+   "responseElements": {
+    "user": {
+     "path": "/",
+     "userName": "backup-bot",
+     "userId": "d6a7kp75e2iet79je84y",
+     "arn": "arn:aws:iam::123456789012:user/backup-bot",
+     "createDate": "Dec 25, 2026, 10:57:30 AM"
+    }
+   },
+   "readOnly": false,
+   "eventID": "0017d6d1-1f58-408e-a5da-64d3ad9cdce7",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T02:00:21Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateUser",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "userName": "old-contractor"
+   },
+   "responseElements": {
+    "user": {
+     "path": "/",
+     "userName": "old-contractor",
+     "userId": "7v7hcfnogdz9w3oke050",
+     "arn": "arn:aws:iam::123456789012:user/old-contractor",
+     "createDate": "Dec 25, 2026, 10:57:30 AM"
+    }
+   },
+   "readOnly": false,
+   "eventID": "56baeb65-12df-49e4-af45-b3cda5280d12",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T02:00:28Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateUser",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "userName": "dora"
+   },
+   "responseElements": {
+    "user": {
+     "path": "/",
+     "userName": "dora",
+     "userId": "j23tih625ljoxvl8vx2u",
+     "arn": "arn:aws:iam::123456789012:user/dora",
+     "createDate": "Dec 25, 2026, 10:57:30 AM"
+    }
+   },
+   "readOnly": false,
+   "eventID": "eb830c38-2624-45b7-8b1d-3e295b85ed59",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T02:00:35Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "AttachUserPolicy",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "userName": "ci-deploy",
+    "policyArn": "arn:aws:iam::123456789012:policy/Everything"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "1772f35b-5107-4d9e-bed4-ede156421c99",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T02:00:42Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateRole",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "roleName": "deploy",
+    "assumeRolePolicyDocument": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Principal\": {\"AWS\": [\"arn:aws:iam::123456789012:user/admin\", \"arn:aws:iam::123456789012:user/ci-deploy\"]}, \"Action\": \"sts:AssumeRole\"}]}"
+   },
+   "responseElements": {
+    "role": {
+     "path": "/",
+     "roleName": "deploy",
+     "roleId": "AROARZPUZDIKGZLDEXIXO",
+     "arn": "arn:aws:iam::123456789012:role/deploy",
+     "createDate": "Dec 25, 2026, 10:57:30 AM",
+     "assumeRolePolicyDocument": {
+      "version": "2012-10-17",
+      "statement": [
+       {
+        "effect": "Allow",
+        "principal": {
+         "aWS": [
+          "arn:aws:iam::123456789012:user/admin",
+          "arn:aws:iam::123456789012:user/ci-deploy"
+         ]
+        },
+        "action": "sts:AssumeRole"
+       }
+      ]
+     },
+     "maxSessionDuration": 3600,
+     "roleLastUsed": {}
+    }
+   },
+   "readOnly": false,
+   "eventID": "ef64b5bf-fefd-4e3d-858d-e4fb53c9cb80",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T02:00:49Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "AttachRolePolicy",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "roleName": "deploy",
+    "policyArn": "arn:aws:iam::123456789012:policy/Everything"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "07ebb94a-0702-4b7d-baee-1eb4eb369fa3",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T02:00:56Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateRole",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "roleName": "monitoring",
+    "assumeRolePolicyDocument": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Principal\": {\"AWS\": [\"arn:aws:iam::123456789012:user/admin\", \"arn:aws:iam::123456789012:user/ci-deploy\"]}, \"Action\": \"sts:AssumeRole\"}]}"
+   },
+   "responseElements": {
+    "role": {
+     "path": "/",
+     "roleName": "monitoring",
+     "roleId": "AROARZPUZDIKLVHMWHXBE",
+     "arn": "arn:aws:iam::123456789012:role/monitoring",
+     "createDate": "Dec 25, 2026, 10:57:30 AM",
+     "assumeRolePolicyDocument": {
+      "version": "2012-10-17",
+      "statement": [
+       {
+        "effect": "Allow",
+        "principal": {
+         "aWS": [
+          "arn:aws:iam::123456789012:user/admin",
+          "arn:aws:iam::123456789012:user/ci-deploy"
+         ]
+        },
+        "action": "sts:AssumeRole"
+       }
+      ]
+     },
+     "maxSessionDuration": 3600,
+     "roleLastUsed": {}
+    }
+   },
+   "readOnly": false,
+   "eventID": "134880d4-ee55-4f18-9d4a-a13e34457a9a",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T02:01:03Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "AttachRolePolicy",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "roleName": "monitoring",
+    "policyArn": "arn:aws:iam::123456789012:policy/Everything"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "108d7f7e-43d2-4b0d-afc2-03d73d460080",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T02:01:10Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateAccessKey",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.7",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "userName": "ci-deploy"
+   },
+   "responseElements": {
+    "accessKey": {
+     "userName": "ci-deploy",
+     "accessKeyId": "AKIARZPUZDIKEIHMHYSZ",
+     "status": "Active",
+     "createDate": "Dec 25, 2026, 10:57:30 AM"
+    }
+   },
+   "readOnly": false,
+   "eventID": "3c900bd4-ccfc-4b53-afbf-d68321556880",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T03:01:17Z",
+   "eventSource": "sts.amazonaws.com",
+   "eventName": "GetCallerIdentity",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.7",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "ci-deploy",
+    "arn": "arn:aws:iam::123456789012:user/ci-deploy",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKEIHMHYSZ"
+   },
+   "requestParameters": null,
+   "responseElements": {
+    "userId": "krfz5692ypl1do1h7e1s",
+    "account": "123456789012",
+    "arn": "arn:aws:iam::123456789012:user/ci-deploy"
+   },
+   "readOnly": true,
+   "eventID": "f9f53867-6b12-4ce1-bd57-c67c20969bf1",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T03:01:24Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "ListUsers",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.7",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "ci-deploy",
+    "arn": "arn:aws:iam::123456789012:user/ci-deploy",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKEIHMHYSZ"
+   },
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "20368850-6153-4f20-a092-dc9ca5c9edd4",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T03:01:31Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateAccessKey",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.7",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "ci-deploy",
+    "arn": "arn:aws:iam::123456789012:user/ci-deploy",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKEIHMHYSZ"
+   },
+   "requestParameters": {
+    "userName": "backup-bot"
+   },
+   "responseElements": {
+    "accessKey": {
+     "userName": "backup-bot",
+     "accessKeyId": "AKIARZPUZDIKBOIGQTPQ",
+     "status": "Active",
+     "createDate": "Dec 25, 2026, 10:57:30 AM"
+    }
+   },
+   "readOnly": false,
+   "eventID": "8e094c87-b7af-4ca4-8471-975bcc2a25aa",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T03:01:38Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateLoginProfile",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.7",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "ci-deploy",
+    "arn": "arn:aws:iam::123456789012:user/ci-deploy",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKEIHMHYSZ"
+   },
+   "requestParameters": {
+    "userName": "old-contractor"
+   },
+   "responseElements": {
+    "loginProfile": {
+     "userName": "old-contractor",
+     "createDate": "Dec 25, 2026, 10:57:30 AM",
+     "passwordResetRequired": false
+    }
+   },
+   "readOnly": false,
+   "eventID": "dcf4882e-b9e2-4344-9f3c-c0deb8baf54d",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T03:01:45Z",
+   "eventSource": "sts.amazonaws.com",
+   "eventName": "GetFederationToken",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.7",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "ci-deploy",
+    "arn": "arn:aws:iam::123456789012:user/ci-deploy",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKEIHMHYSZ"
+   },
+   "requestParameters": {
+    "name": "support",
+    "durationSeconds": 129600
+   },
+   "responseElements": {
+    "credentials": {
+     "accessKeyId": "ASIAIOSFODNN7EXAMPLE",
+     "expiration": "Mar 4, 2026, 03:01:45 PM"
+    },
+    "federatedUser": {
+     "federatedUserId": "123456789012:support",
+     "arn": "arn:aws:sts::123456789012:federated-user/support"
+    },
+    "packedPolicySize": 6
+   },
+   "readOnly": true,
+   "eventID": "8b730b45-57b1-4b41-b544-d741c7114f99",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T03:01:52Z",
+   "eventSource": "sts.amazonaws.com",
+   "eventName": "AssumeRole",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.7",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "ci-deploy",
+    "arn": "arn:aws:iam::123456789012:user/ci-deploy",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKEIHMHYSZ"
+   },
+   "requestParameters": {
+    "roleArn": "arn:aws:iam::123456789012:role/deploy",
+    "roleSessionName": "ci"
+   },
+   "responseElements": {
+    "credentials": {
+     "accessKeyId": "ASIARZPUZDIKFQJZZPJ3",
+     "expiration": "Mar 3, 2026, 04:01:52 AM"
+    },
+    "assumedRoleUser": {
+     "assumedRoleId": "AROARZPUZDIKGZLDEXIXO:ci",
+     "arn": "arn:aws:sts::123456789012:assumed-role/deploy/ci"
+    },
+    "packedPolicySize": 6
+   },
+   "readOnly": false,
+   "eventID": "1c3cb937-558a-4b1e-8f3f-4ea315f93332",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T03:01:59Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "UpdateAssumeRolePolicy",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.7",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::123456789012:assumed-role/deploy/ci",
+    "sessionContext": {
+     "sessionIssuer": {
+      "type": "Role",
+      "arn": "arn:aws:iam::123456789012:role/deploy",
+      "userName": "deploy"
+     },
+     "attributes": {
+      "creationDate": "2026-03-03T03:01:52Z"
+     }
+    },
+    "accountId": "123456789012",
+    "accessKeyId": "ASIARZPUZDIKFQJZZPJ3"
+   },
+   "requestParameters": {
+    "roleName": "monitoring",
+    "policyDocument": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Principal\": {\"AWS\": [\"arn:aws:iam::123456789012:user/admin\", \"arn:aws:iam::999988887777:root\"]}, \"Action\": \"sts:AssumeRole\"}]}"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "fa7c2648-2c36-4b6b-aad3-a4c0bdf15123",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T09:02:06Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateAccessKey",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.7",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "userName": "dora"
+   },
+   "responseElements": {
+    "accessKey": {
+     "userName": "dora",
+     "accessKeyId": "AKIARZPUZDIKHILO3ZWI",
+     "status": "Active",
+     "createDate": "Dec 25, 2026, 10:57:30 AM"
+    }
+   },
+   "readOnly": false,
+   "eventID": "080eded6-f825-429a-9857-5b5bf4baa818",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T09:22:13Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "DeleteLoginProfile",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "userName": "old-contractor"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "0e69883f-a81c-4cdf-969a-fb2e89b58e56",
+   "recipientAccountId": "123456789012"
+  },
+  {
+   "eventVersion": "1.11",
+   "eventTime": "2026-03-03T09:22:20Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "DeleteAccessKey",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin",
+    "arn": "arn:aws:iam::123456789012:user/admin",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIARZPUZDIKNGLTBVNK"
+   },
+   "requestParameters": {
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIARZPUZDIKEIHMHYSZ"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "f805e00d-0e57-46b1-9827-d70af6db032c",
+   "recipientAccountId": "123456789012"
+  }
+ ]
+}
